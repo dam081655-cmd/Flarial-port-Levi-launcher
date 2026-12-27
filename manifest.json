@@ -1,0 +1,8 @@
+{
+  "type": "preload-native",
+  "name": "Probe Mod",
+  "author": "local",
+  "version": "0.1.0",
+  "entry": "libprobe_mod.so",
+  "minecraft_versions": []
+}
